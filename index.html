@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOCK SHOP | 暮らしを整えるセレクトショップ</title>
+  <link rel="icon" href="favicon.svg">
+  <meta name="description" content="厳選した日用品とアパレルをお届けするECサイトのデモ（モックアップ）。">
+  <meta property="og:title" content="MOCK SHOP">
+  <meta property="og:description" content="暮らしを整えるセレクトショップ（デモ用モックアップ）">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="index.html">MOCK<span>SHOP</span></a>
+      <nav class="nav">
+        <a href="index.html">すべて</a>
+        <a href="index.html">アパレル</a>
+        <a href="index.html">生活雑貨</a>
+        <a href="index.html">ガジェット</a>
+      </nav>
+      <span class="header-spacer"></span>
+      <a class="cart-link" href="cart.html" aria-label="カート">🛒<span class="cart-badge" id="cart-badge" hidden>0</span></a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>暮らしを、少し豊かに。</h1>
+      <p>厳選した日用品とアパレルをお届けするセレクトショップ。今日から使える上質なアイテムを。</p>
+      <a class="btn btn--primary" href="#products">商品を見る</a>
+    </div>
+  </section>
+
+  <main class="wrap" id="products">
+    <div class="section-head">
+      <h2>新着アイテム</h2>
+      <small>全 8 商品</small>
+    </div>
+    <div class="grid" id="product-grid"><!-- main.js が描画 --></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 MOCK SHOP — これはデモ用モックアップです。</div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

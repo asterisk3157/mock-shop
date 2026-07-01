@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>カート | MOCK SHOP</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="index.html">MOCK<span>SHOP</span></a>
+      <nav class="nav">
+        <a href="index.html">すべて</a>
+        <a href="index.html">アパレル</a>
+        <a href="index.html">生活雑貨</a>
+        <a href="index.html">ガジェット</a>
+      </nav>
+      <span class="header-spacer"></span>
+      <a class="cart-link" href="cart.html" aria-label="カート">🛒<span class="cart-badge" id="cart-badge" hidden>0</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="section-head" style="margin-top:32px"><h2>ショッピングカート</h2></div>
+    <div class="cart" id="cart-body"><!-- main.js が描画 --></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 MOCK SHOP — これはデモ用モックアップです。</div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
