@@ -2,7 +2,7 @@
 
 ECサイトのモックアップ。ビルド不要の静的サイト（HTML + CSS + バニラ JavaScript）で、外部 CDN・ネットワークに依存せずオフラインで動作する。
 
-🔗 **公開URL**: TBD（Cloudflare Pages デプロイ完了後に記入）
+🔗 **公開URL**: https://mock-shop.pages.dev
 
 > これはデモ用モックアップです。決済・在庫・会員機能は実装されていません。
 
